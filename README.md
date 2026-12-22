@@ -10,6 +10,7 @@ I run Linux every day and like finding out why something broke.
 |---|---|
 | [linux-backup-recovery](https://github.com/tziz0/linux-backup-recovery) | Encrypted, scheduled backups of a whole Linux system, and a tested restore. Bash, systemd, restic, Btrfs |
 | [linux-endpoint-toolkit](https://github.com/tziz0/linux-endpoint-toolkit) | USB device control, Wi-Fi login pages, file recovery, and a [crash postmortem](https://github.com/tziz0/linux-endpoint-toolkit/blob/main/docs/postmortem-compositor-crash.md) |
+| [fullup](https://github.com/tziz0/fullup) | One-command, walk-away system updates for Arch Linux, with health checks and a check that past fixes survived. Bash, systemd |
 | [dns-policy-audit](https://github.com/tziz0/dns-policy-audit) | Tests a DNS filtering policy against real query logs before it goes live. Python |
 
 **Works with:** Linux (Arch, Ubuntu, RHEL), Bash, systemd, Python, PowerShell, Windows,
